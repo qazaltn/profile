@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  background: pink;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+.container {
+  /* padding: 20px; */
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  grid-template-areas:
+    "item1 item1 item2 item3"
+    "item4 item5 item5 item3";
+    gap: 50px;
+   
+}
+.item1 {
+  background-color: blueviolet;
+  grid-area: item1;
+  border-radius: 15px;
+}
+.item2 {
+  grid-area: item2;
+  background-color: gray;
+    border-radius: 15px;
+}
+.item3 {
+  grid-area: item3;
+  background-color: white;
+    border-radius: 15px;
+}
+.item4 {
+  grid-area: item4;
+  background-color: white;
+    border-radius: 15px;
+}
+.item5 {
+  grid-area: item5;
+  background-color: black; 
+   border-radius: 15px;
+}
